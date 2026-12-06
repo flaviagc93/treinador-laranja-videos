@@ -1,114 +1,122 @@
 [
-  {
-    "file": "videos/cardio.mp4",
-    "caption": "(já publicado)",
-    "comment": "",
-    "status": "publicado",
-    "media_id": "17969571711217463",
-    "data": "2026-12-03"
-  },
-  {
-    "file": "videos/rosca.mp4",
-    "caption": "Rosca inclinada ou rosca Scott: qual cresce mais o bíceps? 🟠\n\nNum estudo com 63 mulheres jovens, 8 semanas, 2x por semana, a rosca inclinada gerou mais crescimento perto do ombro e a rosca Scott, perto do cotovelo. As diferenças foram pequenas, perto de 1 milímetro, e a força foi maior no exercício treinado por cada grupo. Minha leitura: alternar as duas pode cobrir o bíceps inteiro.\n\nVocê faz rosca inclinada ou Scott? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFonte: Kassiano et al., 2025, Int J Sports Med (link no comentário fixado).\n#rosca #biceps #hipertrofia #treino #ciencia",
-    "comment": "Estudo: Kassiano et al. (2025), Int J Sports Med https://pubmed.ncbi.nlm.nih.gov/39809454/",
-    "status": "publicado",
-    "media_id": "17974111803194951",
-    "nota": "postado manualmente em 02/12"
-  },
-  {
-    "file": "videos/legpress_agach.mp4",
-    "caption": "Leg press ou agachamento: qual cresce mais perna? 🟠\n\nUm estudo comparou 10 semanas de agachamento, leg press ou os dois juntos, em 26 homens sem treino de força. A massa magra subiu nos três grupos, sem diferença entre eles; já a força melhorou mais no exercício que cada grupo treinou. Até onde achei, nenhum estudo mostra que um dos dois faz a perna crescer mais. Escolha o que você executa bem e consegue progredir.\n\nQual você faz mais, leg press ou agachamento? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFonte: Rossi et al., 2018, J Sports Med Phys Fitness (link no comentário fixado).\n#legpress #agachamento #treinodepernas #hipertrofia #ciencia",
-    "comment": "Estudo: Rossi et al. (2018), J Sports Med Phys Fitness https://pubmed.ncbi.nlm.nih.gov/27735888/",
-    "status": "publicado",
-    "nota": "postado manualmente pela Flávia"
-  },
-  {
-    "file": "videos/falha.mp4",
-    "caption": "Treinar até a falha é obrigatório para crescer? 🟠\n\nUma revisão com 15 estudos de hipertrofia não achou evidência de que a falha seja superior a parar antes; a vantagem, quando aparece, é mínima. Outra meta-análise chegou à mesma conclusão, em força e hipertrofia. Limites: quase só adultos jovens, e nem sempre se sabe quantas repetições sobraram. Minha leitura prática: série com esforço, perto da falha; chegar nela é opcional.\n\nVocê treina até a falha? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Refalo et al., 2023, Sports Med; Grgic et al., 2022, J Sport Health Sci (links no comentário fixado).\n#falhamuscular #hipertrofia #treino #musculacao #ciencia",
-    "comment": "Estudos: Refalo et al. (2023), Sports Med https://doi.org/10.1007/s40279-022-01784-y · Grgic et al. (2022), J Sport Health Sci https://doi.org/10.1016/j.jshs.2021.01.007",
-    "status": "publicado",
-    "nota": "postado manualmente pela Flávia"
-  },
-  {
-    "file": "videos/descanso.mp4",
-    "caption": "Descansar pouco entre as séries faz crescer mais? 🟠\n\nNum estudo com 21 homens treinados, 8 semanas com descanso de 3 minutos deram mais força e mais músculo que com 1 minuto. Em outro, com o volume de treino igualado, descanso curto ou longo deu resultado parecido. Uma meta-análise de 2024 também viu ganhos parecidos. Minha leitura: descanse o suficiente para manter a carga e as repetições nas séries seguintes.\n\nQuanto você descansa entre as séries? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Schoenfeld et al., 2016; Longo et al., 2022; Front Sports Act Living, 2024 (links no comentário fixado).\n#descanso #hipertrofia #treino #musculacao #ciencia",
-    "comment": "Estudos: Schoenfeld et al. (2016), J Strength Cond Res https://pubmed.ncbi.nlm.nih.gov/26605807/ · Longo et al. (2022), J Strength Cond Res https://pubmed.ncbi.nlm.nih.gov/35622106/ · Meta-análise 2024, Front Sports Act Living https://pubmed.ncbi.nlm.nih.gov/39205815/",
-    "status": "publicado",
-    "nota": "postado manualmente pela Flávia"
-  },
-  {
-    "file": "videos/amplitude.mp4",
-    "caption": "Repetição parcial ou completa: qual cresce mais músculo? 🟠\n\nUma meta-análise de 2021 viu mais hipertrofia nas pernas com amplitude completa. Outra, com 23 estudos, achou diferença mínima entre parcial e completa, e a parcial feita com o músculo alongado pareceu render bem. Um estudo com treinados viu resultado parecido entre parciais alongadas e completa. Os estudos são poucos e diferentes entre si. Minha leitura: amplitude completa e, se quiser, parcial no ponto alongado.\n\nVocê faz repetição completa ou meia-rep? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Scand J Med Sci Sports, 2021; Wolf et al., 2023; Wolf et al., 2025 (links no comentário fixado).\n#amplitude #parcial #hipertrofia #treino #ciencia",
-    "comment": "Estudos: Scand J Med Sci Sports (2021) https://pubmed.ncbi.nlm.nih.gov/34170576/ · Wolf et al. (2023), Int J Strength Cond https://doi.org/10.51224/SRXIV.198 · Wolf et al. (2025), PeerJ https://doi.org/10.7717/peerj.18904",
-    "status": "publicado",
-    "nota": "postado manualmente pela Flávia"
-  },
-  {
-    "file": "videos/frequencia.mp4",
-    "caption": "Frequência semanal: 1x ou 2x por músculo, qual constrói mais? 🟠\n\nUma meta-análise de 2016 viu mais hipertrofia com frequência maior, mas em parte dos estudos o volume de treino não era igual entre os grupos. Em outra meta-análise, com 25 estudos, os que igualaram o volume não mostraram diferença significativa entre frequência alta e baixa. Um estudo com homens treinados viu hipertrofia parecida com 3 ou 6 treinos por semana. Minha leitura: escolha a frequência que permita fazer o volume da semana com qualidade.\n\nQuantas vezes por semana você treina cada músculo? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Schoenfeld et al., 2016, Sports Med; meta-análise de 25 estudos, 2019; Saric et al., 2019, J Strength Cond Res (links no comentário fixado).\n#frequencia #hipertrofia #treino #musculacao #ciencia",
-    "comment": "Estudos: Schoenfeld et al. (2016), Sports Med https://pubmed.ncbi.nlm.nih.gov/27102172/ · Meta-análise de 25 estudos (2019) https://pubmed.ncbi.nlm.nih.gov/30558493/ · Saric et al. (2019), J Strength Cond Res https://pubmed.ncbi.nlm.nih.gov/30363041/",
-    "status": "publicado",
-    "nota": "postado manualmente pela Flávia"
-  },
-  {
-    "file": "videos/alongado.mp4",
-    "caption": "Treinar alongado faz crescer mais? 🟠\n\nUma revisão de 2025 sugere que treinar com o músculo alongado pode gerar mais crescimento, e uma revisão anterior viu esse padrão em quadríceps, bíceps e tríceps. Mas outra meta-análise, com 12 estudos, não viu vantagem clara no crescimento regional, e alongar sem treinar teve efeito pequeno. Minha leitura: use amplitude completa e inclua exercícios que carregam o músculo alongado.\n\nVocê treina priorizando o músculo alongado? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Wolf et al., 2025; Kassiano et al., 2023; Varovic et al., 2025; Warneke et al., 2024 (links no comentário fixado).\n#hipertrofia #treino #musculacao #amplitude #ciencia",
-    "comment": "Estudos: Wolf et al. (2025), Sports Med Health Sci https://doi.org/10.1016/j.smhs.2025.03.001 · Kassiano et al. (2023), J Strength Cond Res https://pubmed.ncbi.nlm.nih.gov/36662126/ · Varovic et al. (2025) https://doi.org/10.1055/a-2615-4935 · Warneke et al. (2024), Sports Med Open https://pubmed.ncbi.nlm.nih.gov/38637473/",
-    "status": "publicado",
-    "nota": "postado manualmente pela Flávia"
-  },
-  {
-    "file": "videos/parou.mp4",
-    "caption": "Parou de treinar, perdeu tudo? 🟠\n\nUma meta-análise em idosos viu o músculo diminuir depois de parar de treinar: em pausas de 12 a 24 semanas a queda não foi significativa; com 31 a 52 semanas, foi. Em outro estudo, adultos sem treino prévio fizeram 10 semanas de treino, 10 de pausa e mais 10 de treino. Na pausa, força e músculo caíram, mas voltaram rápido ao retomar, e no fim os resultados foram parecidos com os de quem treinou direto. Minha leitura: uma pausa curta não zera o progresso; o importante é voltar.\n\nVocê já ficou muito tempo sem treinar? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Grgic, 2022, IJERPH; Scand J Med Sci Sports, 2024 (links no comentário fixado).\n#treino #hipertrofia #musculacao #ciencia #motivacao",
-    "comment": "Estudos: Grgic (2022), IJERPH https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9657634/ · Scand J Med Sci Sports (2024) https://pubmed.ncbi.nlm.nih.gov/39364857/",
-    "status": "publicado",
-    "media_id": "18062876174563368",
-    "data": "2026-12-04"
-  },
-  {
-    "file": "videos/esteira.mp4",
-    "caption": "Esteira inclinada ou corrida: qual queima mais? 🟠\n\nUm estudo com 16 adultos igualou o gasto total de energia entre duas sessões: andar com 12% de inclinação a 3 milhas por hora por 30 minutos, ou correr no ritmo escolhido. Para gastar a mesma energia, a caminhada inclinada levou mais tempo, e por minuto a corrida gastou mais energia. A inclinada, por outro lado, usou mais gordura e menos carboidrato como combustível. É um estudo pequeno. Minha leitura: com pouco tempo, a corrida rende mais por minuto; a inclinada serve a quem prefere caminhar.\n\nVocê prefere esteira inclinada ou corrida? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFonte: Int J Exerc Sci, 2025 (links no comentário fixado).\n#esteira #corrida #emagrecimento #treino #ciencia",
-    "comment": "Estudo: Int J Exerc Sci (2025) https://pubmed.ncbi.nlm.nih.gov/39917588/",
-    "status": "publicado",
-    "media_id": "18121400012047055",
-    "data": "2026-12-05"
-  },
-  {
-    "file": "videos/alongar.mp4",
-    "caption": "Alongar antes do treino tira sua força? 🟠\n\nUma revisão sistemática viu que, logo após o alongamento estático, o desempenho caiu em média 3,7%, enquanto no dinâmico subiu 1,3%. Com 60 segundos ou mais por músculo, a queda foi de 4,6%; com menos de 60 segundos, 1,1%. Em testes com o músculo em posição alongada, o estático até melhorou 2,2%. Minha leitura: alongamento estático longo antes do treino pode atrapalhar; os curtos, no aquecimento, pesam pouco.\n\nVocê alonga antes ou depois de treinar? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFonte: Behm et al., 2016, Appl Physiol Nutr Metab (links no comentário fixado).\n#alongamento #treino #musculacao #ciencia #performance",
-    "comment": "Estudo: Behm et al. (2016), Appl Physiol Nutr Metab https://doi.org/10.1139/apnm-2015-0235",
-    "status": "publicado",
-    "media_id": "18145231858620312",
-    "date": "2026-12-06"
-  },
-  {
-    "file": "videos/gordura_localizada.mp4",
-    "caption": "Dá pra perder gordura só da barriga treinando ali? 🟠\n\nUma meta-análise reuniu 37 comparações em que só uma perna era treinada e a outra ficava parada, em adultos saudáveis. Em 17 comparações a perna treinada teve menos gordura; em 20, foi a outra. No conjunto, a diferença foi praticamente zero. Minha leitura: treinar o músculo não queima a gordura que está em cima dele.\n\nVocê já fez abdominal para secar a barriga? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFonte: Ramírez-Campillo et al., 2022, Human Movement (link no comentário fixado).\n#treino #emagrecimento #musculacao #ciencia #gordura",
-    "comment": "Estudo: Ramírez-Campillo et al. (2022), Human Movement https://doi.org/10.5114/HM.2022.110373",
-    "status": "pendente"
-  },
-  {
-    "file": "videos/series.mp4",
-    "caption": "Quantas séries por semana para crescer músculo? 🟠\n\nUma meta-análise com 15 estudos viu mais crescimento muscular com mais séries semanais, numa relação gradual. Quando as séries foram divididas em faixas, a diferença apareceu só como tendência. Uma revisão de 2022, com jovens treinados, sugere de 12 a 20 séries por músculo por semana, e entre volume moderado e alto não houve diferença para quadríceps e bíceps. Minha leitura: comece com volume moderado e só suba se você tiver tempo e recuperação.\n\nQuantas séries você faz por músculo? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Schoenfeld et al., 2017, J Sports Sci; Baz-Valle et al., 2022, J Hum Kinet (links no comentário fixado).\n#treino #hipertrofia #musculacao #ciencia #series",
-    "comment": "Estudos: Schoenfeld, Ogborn e Krieger (2017), J Sports Sci https://pubmed.ncbi.nlm.nih.gov/27433992/ · Baz-Valle et al. (2022), J Hum Kinet https://pmc.ncbi.nlm.nih.gov/articles/PMC8884877",
-    "status": "pendente"
-  },
-  {
-    "file": "videos/jejum.mp4",
-    "caption": "Treinar em jejum atrapalha o ganho de músculo? 🟠\n\nUma meta-análise com apenas 4 estudos, 3 deles com alto risco de viés, não viu diferença significativa entre treinar em jejum e treinar alimentado em massa magra, hipertrofia e força. A redução de gordura foi maior no grupo em jejum. A base de evidências é pequena e de qualidade limitada. Minha leitura: se você rende bem em jejum, tudo bem; se a carga cai, coma antes.\n\nVocê treina em jejum? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFonte: J Bodyw Mov Ther, 2025 (links no comentário fixado).\n#jejum #treino #hipertrofia #musculacao #ciencia",
-    "comment": "Estudo: J Bodyw Mov Ther (2025) https://pubmed.ncbi.nlm.nih.gov/41316673/",
-    "status": "pendente"
-  },
-  {
-    "file": "videos/cafeina.mp4",
-    "caption": "Cafeína melhora o treino de força? 🟠\n\nUma revisão de 21 meta-análises viu que a cafeína melhorou força muscular, resistência muscular e potência, além de salto e velocidade. Uma revisão de 2021 apontou evidência convincente em força máxima, resistência muscular, velocidade e potência, e alguma evidência de ganhos maiores em força e potência ao longo do treino. As doses estudadas ficam entre 3 e 9 mg por quilo de peso. Minha leitura: a cafeína é um recurso, não uma obrigação; teste a sua dose com cuidado.\n\nVocê toma cafeína antes de treinar? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Grgic et al., 2020, Br J Sports Med; Grgic, 2021, Sports Med; Grgic et al., 2019, Sports Med (links no comentário fixado).\n#cafeina #pretreino #treino #musculacao #ciencia",
-    "comment": "Estudos: Grgic et al. (2020), Br J Sports Med https://pubmed.ncbi.nlm.nih.gov/30926628/ · Grgic (2021), Sports Med https://pubmed.ncbi.nlm.nih.gov/34291426/ · Grgic et al. (2019), Sports Med https://link.springer.com/doi/10.1007/s40279-018-0997-y",
-    "status": "pendente"
-  },
-  {
-    "file": "videos/horario.mp4",
-    "caption": "Treinar de manhã ou à noite: qual horário é melhor? 🟠\n\nUma revisão de 2023 reuniu 26 estudos e não achou evidência a favor nem contra um horário específico; houve alguma evidência de benefício quando treino e teste acontecem na mesma hora do dia. Outra meta-análise, com 11 estudos, viu mais força à noite antes de treinar, mas os ganhos de força foram parecidos, de manhã ou à noite. Minha leitura: o melhor horário é o que você consegue manter.\n\nVocê treina de manhã ou à noite? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Sports Med Open, 2023; Grgic et al., 2019, Chronobiol Int (links no comentário fixado).\n#treino #musculacao #ciencia #rotina #hipertrofia",
-    "comment": "Estudos: Sports Med Open (2023) https://pubmed.ncbi.nlm.nih.gov/37208462/ · Grgic et al. (2019), Chronobiol Int https://vuir.vu.edu.au/40086/",
-    "status": "pendente"
-  }
+ {
+  "file": "videos/cardio.mp4",
+  "caption": "(já publicado)",
+  "comment": "",
+  "status": "publicado",
+  "media_id": "17969571711217463",
+  "data": "2026-12-03"
+ },
+ {
+  "file": "videos/rosca.mp4",
+  "caption": "Rosca inclinada ou rosca Scott: qual cresce mais o bíceps? 🟠\n\nNum estudo com 63 mulheres jovens, 8 semanas, 2x por semana, a rosca inclinada gerou mais crescimento perto do ombro e a rosca Scott, perto do cotovelo. As diferenças foram pequenas, perto de 1 milímetro, e a força foi maior no exercício treinado por cada grupo. Minha leitura: alternar as duas pode cobrir o bíceps inteiro.\n\nVocê faz rosca inclinada ou Scott? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFonte: Kassiano et al., 2025, Int J Sports Med (link no comentário fixado).\n#rosca #biceps #hipertrofia #treino #ciencia",
+  "comment": "Estudo: Kassiano et al. (2025), Int J Sports Med https://pubmed.ncbi.nlm.nih.gov/39809454/",
+  "status": "publicado",
+  "media_id": "17974111803194951",
+  "nota": "postado manualmente em 02/12"
+ },
+ {
+  "file": "videos/legpress_agach.mp4",
+  "caption": "Leg press ou agachamento: qual cresce mais perna? 🟠\n\nUm estudo comparou 10 semanas de agachamento, leg press ou os dois juntos, em 26 homens sem treino de força. A massa magra subiu nos três grupos, sem diferença entre eles; já a força melhorou mais no exercício que cada grupo treinou. Até onde achei, nenhum estudo mostra que um dos dois faz a perna crescer mais. Escolha o que você executa bem e consegue progredir.\n\nQual você faz mais, leg press ou agachamento? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFonte: Rossi et al., 2018, J Sports Med Phys Fitness (link no comentário fixado).\n#legpress #agachamento #treinodepernas #hipertrofia #ciencia",
+  "comment": "Estudo: Rossi et al. (2018), J Sports Med Phys Fitness https://pubmed.ncbi.nlm.nih.gov/27735888/",
+  "status": "publicado",
+  "nota": "postado manualmente pela Flávia"
+ },
+ {
+  "file": "videos/falha.mp4",
+  "caption": "Treinar até a falha é obrigatório para crescer? 🟠\n\nUma revisão com 15 estudos de hipertrofia não achou evidência de que a falha seja superior a parar antes; a vantagem, quando aparece, é mínima. Outra meta-análise chegou à mesma conclusão, em força e hipertrofia. Limites: quase só adultos jovens, e nem sempre se sabe quantas repetições sobraram. Minha leitura prática: série com esforço, perto da falha; chegar nela é opcional.\n\nVocê treina até a falha? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Refalo et al., 2023, Sports Med; Grgic et al., 2022, J Sport Health Sci (links no comentário fixado).\n#falhamuscular #hipertrofia #treino #musculacao #ciencia",
+  "comment": "Estudos: Refalo et al. (2023), Sports Med https://doi.org/10.1007/s40279-022-01784-y · Grgic et al. (2022), J Sport Health Sci https://doi.org/10.1016/j.jshs.2021.01.007",
+  "status": "publicado",
+  "nota": "postado manualmente pela Flávia"
+ },
+ {
+  "file": "videos/descanso.mp4",
+  "caption": "Descansar pouco entre as séries faz crescer mais? 🟠\n\nNum estudo com 21 homens treinados, 8 semanas com descanso de 3 minutos deram mais força e mais músculo que com 1 minuto. Em outro, com o volume de treino igualado, descanso curto ou longo deu resultado parecido. Uma meta-análise de 2024 também viu ganhos parecidos. Minha leitura: descanse o suficiente para manter a carga e as repetições nas séries seguintes.\n\nQuanto você descansa entre as séries? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Schoenfeld et al., 2016; Longo et al., 2022; Front Sports Act Living, 2024 (links no comentário fixado).\n#descanso #hipertrofia #treino #musculacao #ciencia",
+  "comment": "Estudos: Schoenfeld et al. (2016), J Strength Cond Res https://pubmed.ncbi.nlm.nih.gov/26605807/ · Longo et al. (2022), J Strength Cond Res https://pubmed.ncbi.nlm.nih.gov/35622106/ · Meta-análise 2024, Front Sports Act Living https://pubmed.ncbi.nlm.nih.gov/39205815/",
+  "status": "publicado",
+  "nota": "postado manualmente pela Flávia"
+ },
+ {
+  "file": "videos/amplitude.mp4",
+  "caption": "Repetição parcial ou completa: qual cresce mais músculo? 🟠\n\nUma meta-análise de 2021 viu mais hipertrofia nas pernas com amplitude completa. Outra, com 23 estudos, achou diferença mínima entre parcial e completa, e a parcial feita com o músculo alongado pareceu render bem. Um estudo com treinados viu resultado parecido entre parciais alongadas e completa. Os estudos são poucos e diferentes entre si. Minha leitura: amplitude completa e, se quiser, parcial no ponto alongado.\n\nVocê faz repetição completa ou meia-rep? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Scand J Med Sci Sports, 2021; Wolf et al., 2023; Wolf et al., 2025 (links no comentário fixado).\n#amplitude #parcial #hipertrofia #treino #ciencia",
+  "comment": "Estudos: Scand J Med Sci Sports (2021) https://pubmed.ncbi.nlm.nih.gov/34170576/ · Wolf et al. (2023), Int J Strength Cond https://doi.org/10.51224/SRXIV.198 · Wolf et al. (2025), PeerJ https://doi.org/10.7717/peerj.18904",
+  "status": "publicado",
+  "nota": "postado manualmente pela Flávia"
+ },
+ {
+  "file": "videos/frequencia.mp4",
+  "caption": "Frequência semanal: 1x ou 2x por músculo, qual constrói mais? 🟠\n\nUma meta-análise de 2016 viu mais hipertrofia com frequência maior, mas em parte dos estudos o volume de treino não era igual entre os grupos. Em outra meta-análise, com 25 estudos, os que igualaram o volume não mostraram diferença significativa entre frequência alta e baixa. Um estudo com homens treinados viu hipertrofia parecida com 3 ou 6 treinos por semana. Minha leitura: escolha a frequência que permita fazer o volume da semana com qualidade.\n\nQuantas vezes por semana você treina cada músculo? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Schoenfeld et al., 2016, Sports Med; meta-análise de 25 estudos, 2019; Saric et al., 2019, J Strength Cond Res (links no comentário fixado).\n#frequencia #hipertrofia #treino #musculacao #ciencia",
+  "comment": "Estudos: Schoenfeld et al. (2016), Sports Med https://pubmed.ncbi.nlm.nih.gov/27102172/ · Meta-análise de 25 estudos (2019) https://pubmed.ncbi.nlm.nih.gov/30558493/ · Saric et al. (2019), J Strength Cond Res https://pubmed.ncbi.nlm.nih.gov/30363041/",
+  "status": "publicado",
+  "nota": "postado manualmente pela Flávia"
+ },
+ {
+  "file": "videos/alongado.mp4",
+  "caption": "Treinar alongado faz crescer mais? 🟠\n\nUma revisão de 2025 sugere que treinar com o músculo alongado pode gerar mais crescimento, e uma revisão anterior viu esse padrão em quadríceps, bíceps e tríceps. Mas outra meta-análise, com 12 estudos, não viu vantagem clara no crescimento regional, e alongar sem treinar teve efeito pequeno. Minha leitura: use amplitude completa e inclua exercícios que carregam o músculo alongado.\n\nVocê treina priorizando o músculo alongado? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Wolf et al., 2025; Kassiano et al., 2023; Varovic et al., 2025; Warneke et al., 2024 (links no comentário fixado).\n#hipertrofia #treino #musculacao #amplitude #ciencia",
+  "comment": "Estudos: Wolf et al. (2025), Sports Med Health Sci https://doi.org/10.1016/j.smhs.2025.03.001 · Kassiano et al. (2023), J Strength Cond Res https://pubmed.ncbi.nlm.nih.gov/36662126/ · Varovic et al. (2025) https://doi.org/10.1055/a-2615-4935 · Warneke et al. (2024), Sports Med Open https://pubmed.ncbi.nlm.nih.gov/38637473/",
+  "status": "publicado",
+  "nota": "postado manualmente pela Flávia"
+ },
+ {
+  "file": "videos/parou.mp4",
+  "caption": "Parou de treinar, perdeu tudo? 🟠\n\nUma meta-análise em idosos viu o músculo diminuir depois de parar de treinar: em pausas de 12 a 24 semanas a queda não foi significativa; com 31 a 52 semanas, foi. Em outro estudo, adultos sem treino prévio fizeram 10 semanas de treino, 10 de pausa e mais 10 de treino. Na pausa, força e músculo caíram, mas voltaram rápido ao retomar, e no fim os resultados foram parecidos com os de quem treinou direto. Minha leitura: uma pausa curta não zera o progresso; o importante é voltar.\n\nVocê já ficou muito tempo sem treinar? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Grgic, 2022, IJERPH; Scand J Med Sci Sports, 2024 (links no comentário fixado).\n#treino #hipertrofia #musculacao #ciencia #motivacao",
+  "comment": "Estudos: Grgic (2022), IJERPH https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9657634/ · Scand J Med Sci Sports (2024) https://pubmed.ncbi.nlm.nih.gov/39364857/",
+  "status": "publicado",
+  "media_id": "18062876174563368",
+  "data": "2026-12-04",
+  "cover": "covers/parou.jpg"
+ },
+ {
+  "file": "videos/esteira.mp4",
+  "caption": "Esteira inclinada ou corrida: qual queima mais? 🟠\n\nUm estudo com 16 adultos igualou o gasto total de energia entre duas sessões: andar com 12% de inclinação a 3 milhas por hora por 30 minutos, ou correr no ritmo escolhido. Para gastar a mesma energia, a caminhada inclinada levou mais tempo, e por minuto a corrida gastou mais energia. A inclinada, por outro lado, usou mais gordura e menos carboidrato como combustível. É um estudo pequeno. Minha leitura: com pouco tempo, a corrida rende mais por minuto; a inclinada serve a quem prefere caminhar.\n\nVocê prefere esteira inclinada ou corrida? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFonte: Int J Exerc Sci, 2025 (links no comentário fixado).\n#esteira #corrida #emagrecimento #treino #ciencia",
+  "comment": "Estudo: Int J Exerc Sci (2025) https://pubmed.ncbi.nlm.nih.gov/39917588/",
+  "status": "publicado",
+  "media_id": "18121400012047055",
+  "data": "2026-12-05",
+  "cover": "covers/esteira.jpg"
+ },
+ {
+  "file": "videos/alongar.mp4",
+  "caption": "Alongar antes do treino tira sua força? 🟠\n\nUma revisão sistemática viu que, logo após o alongamento estático, o desempenho caiu em média 3,7%, enquanto no dinâmico subiu 1,3%. Com 60 segundos ou mais por músculo, a queda foi de 4,6%; com menos de 60 segundos, 1,1%. Em testes com o músculo em posição alongada, o estático até melhorou 2,2%. Minha leitura: alongamento estático longo antes do treino pode atrapalhar; os curtos, no aquecimento, pesam pouco.\n\nVocê alonga antes ou depois de treinar? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFonte: Behm et al., 2016, Appl Physiol Nutr Metab (links no comentário fixado).\n#alongamento #treino #musculacao #ciencia #performance",
+  "comment": "Estudo: Behm et al. (2016), Appl Physiol Nutr Metab https://doi.org/10.1139/apnm-2015-0235",
+  "status": "publicado",
+  "media_id": "18145231858620312",
+  "date": "2026-12-06",
+  "cover": "covers/alongar.jpg"
+ },
+ {
+  "file": "videos/gordura_localizada.mp4",
+  "caption": "Dá pra perder gordura só da barriga treinando ali? 🟠\n\nUma meta-análise reuniu 37 comparações em que só uma perna era treinada e a outra ficava parada, em adultos saudáveis. Em 17 comparações a perna treinada teve menos gordura; em 20, foi a outra. No conjunto, a diferença foi praticamente zero. Minha leitura: treinar o músculo não queima a gordura que está em cima dele.\n\nVocê já fez abdominal para secar a barriga? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFonte: Ramírez-Campillo et al., 2022, Human Movement (link no comentário fixado).\n#treino #emagrecimento #musculacao #ciencia #gordura",
+  "comment": "Estudo: Ramírez-Campillo et al. (2022), Human Movement https://doi.org/10.5114/HM.2022.110373",
+  "status": "pendente",
+  "cover": "covers/gordura_localizada.jpg"
+ },
+ {
+  "file": "videos/series.mp4",
+  "caption": "Quantas séries por semana para crescer músculo? 🟠\n\nUma meta-análise com 15 estudos viu mais crescimento muscular com mais séries semanais, numa relação gradual. Quando as séries foram divididas em faixas, a diferença apareceu só como tendência. Uma revisão de 2022, com jovens treinados, sugere de 12 a 20 séries por músculo por semana, e entre volume moderado e alto não houve diferença para quadríceps e bíceps. Minha leitura: comece com volume moderado e só suba se você tiver tempo e recuperação.\n\nQuantas séries você faz por músculo? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Schoenfeld et al., 2017, J Sports Sci; Baz-Valle et al., 2022, J Hum Kinet (links no comentário fixado).\n#treino #hipertrofia #musculacao #ciencia #series",
+  "comment": "Estudos: Schoenfeld, Ogborn e Krieger (2017), J Sports Sci https://pubmed.ncbi.nlm.nih.gov/27433992/ · Baz-Valle et al. (2022), J Hum Kinet https://pmc.ncbi.nlm.nih.gov/articles/PMC8884877",
+  "status": "pendente",
+  "cover": "covers/series.jpg"
+ },
+ {
+  "file": "videos/jejum.mp4",
+  "caption": "Treinar em jejum atrapalha o ganho de músculo? 🟠\n\nUma meta-análise com apenas 4 estudos, 3 deles com alto risco de viés, não viu diferença significativa entre treinar em jejum e treinar alimentado em massa magra, hipertrofia e força. A redução de gordura foi maior no grupo em jejum. A base de evidências é pequena e de qualidade limitada. Minha leitura: se você rende bem em jejum, tudo bem; se a carga cai, coma antes.\n\nVocê treina em jejum? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFonte: J Bodyw Mov Ther, 2025 (links no comentário fixado).\n#jejum #treino #hipertrofia #musculacao #ciencia",
+  "comment": "Estudo: J Bodyw Mov Ther (2025) https://pubmed.ncbi.nlm.nih.gov/41316673/",
+  "status": "pendente",
+  "cover": "covers/jejum.jpg"
+ },
+ {
+  "file": "videos/cafeina.mp4",
+  "caption": "Cafeína melhora o treino de força? 🟠\n\nUma revisão de 21 meta-análises viu que a cafeína melhorou força muscular, resistência muscular e potência, além de salto e velocidade. Uma revisão de 2021 apontou evidência convincente em força máxima, resistência muscular, velocidade e potência, e alguma evidência de ganhos maiores em força e potência ao longo do treino. As doses estudadas ficam entre 3 e 9 mg por quilo de peso. Minha leitura: a cafeína é um recurso, não uma obrigação; teste a sua dose com cuidado.\n\nVocê toma cafeína antes de treinar? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Grgic et al., 2020, Br J Sports Med; Grgic, 2021, Sports Med; Grgic et al., 2019, Sports Med (links no comentário fixado).\n#cafeina #pretreino #treino #musculacao #ciencia",
+  "comment": "Estudos: Grgic et al. (2020), Br J Sports Med https://pubmed.ncbi.nlm.nih.gov/30926628/ · Grgic (2021), Sports Med https://pubmed.ncbi.nlm.nih.gov/34291426/ · Grgic et al. (2019), Sports Med https://link.springer.com/doi/10.1007/s40279-018-0997-y",
+  "status": "pendente",
+  "cover": "covers/cafeina.jpg"
+ },
+ {
+  "file": "videos/horario.mp4",
+  "caption": "Treinar de manhã ou à noite: qual horário é melhor? 🟠\n\nUma revisão de 2023 reuniu 26 estudos e não achou evidência a favor nem contra um horário específico; houve alguma evidência de benefício quando treino e teste acontecem na mesma hora do dia. Outra meta-análise, com 11 estudos, viu mais força à noite antes de treinar, mas os ganhos de força foram parecidos, de manhã ou à noite. Minha leitura: o melhor horário é o que você consegue manter.\n\nVocê treina de manhã ou à noite? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Sports Med Open, 2023; Grgic et al., 2019, Chronobiol Int (links no comentário fixado).\n#treino #musculacao #ciencia #rotina #hipertrofia",
+  "comment": "Estudos: Sports Med Open (2023) https://pubmed.ncbi.nlm.nih.gov/37208462/ · Grgic et al. (2019), Chronobiol Int https://vuir.vu.edu.au/40086/",
+  "status": "pendente",
+  "cover": "covers/horario.jpg"
+ }
 ]
