@@ -114,21 +114,21 @@
   "file": "videos/cafeina.mp4",
   "caption": "Cafeína melhora o treino de força? 🟠\n\nUma revisão de 21 meta-análises viu que a cafeína melhorou força muscular, resistência muscular e potência, além de salto e velocidade. Uma revisão de 2021 apontou evidência convincente em força máxima, resistência muscular, velocidade e potência, e alguma evidência de ganhos maiores em força e potência ao longo do treino. As doses estudadas ficam entre 3 e 9 mg por quilo de peso. Minha leitura: a cafeína é um recurso, não uma obrigação; teste a sua dose com cuidado.\n\nVocê toma cafeína antes de treinar? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Grgic et al., 2020, Br J Sports Med; Grgic, 2021, Sports Med; Grgic et al., 2019, Sports Med (links no comentário fixado).\n#cafeina #pretreino #treino #musculacao #ciencia",
   "comment": "Estudos: Grgic et al. (2020), Br J Sports Med https://pubmed.ncbi.nlm.nih.gov/30926628/ · Grgic (2021), Sports Med https://pubmed.ncbi.nlm.nih.gov/34291426/ · Grgic et al. (2019), Sports Med https://link.springer.com/doi/10.1007/s40279-018-0997-y",
-  "status": "pendente",
+  "status": "em_espera",
   "cover": "covers/cafeina.jpg"
  },
  {
   "file": "videos/horario.mp4",
   "caption": "Treinar de manhã ou à noite: qual horário é melhor? 🟠\n\nUma revisão de 2023 reuniu 26 estudos e não achou evidência a favor nem contra um horário específico; houve alguma evidência de benefício quando treino e teste acontecem na mesma hora do dia. Outra meta-análise, com 11 estudos, viu mais força à noite antes de treinar, mas os ganhos de força foram parecidos, de manhã ou à noite. Minha leitura: o melhor horário é o que você consegue manter.\n\nVocê treina de manhã ou à noite? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Sports Med Open, 2023; Grgic et al., 2019, Chronobiol Int (links no comentário fixado).\n#treino #musculacao #ciencia #rotina #hipertrofia",
   "comment": "Estudos: Sports Med Open (2023) https://pubmed.ncbi.nlm.nih.gov/37208462/ · Grgic et al. (2019), Chronobiol Int https://vuir.vu.edu.au/40086/",
-  "status": "pendente",
+  "status": "em_espera",
   "cover": "covers/horario.jpg"
  },
  {
   "file": "videos/jejum_novo.mp4",
   "caption": "A Bia treina em jejum às seis da manhã. O Caio garante que ela vai perder músculo. Será? 🟠\n\nUma meta-análise com apenas 4 estudos, 3 deles com alto risco de viés, não viu diferença significativa entre treinar em jejum e treinar alimentado em massa magra, hipertrofia e força. A redução de gordura foi maior no grupo em jejum. A base de evidências é pequena e de qualidade limitada. Minha leitura (interpretação minha): se você rende bem em jejum, tudo bem; se a carga cai, coma antes.\n\nVocê treina em jejum? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFonte: J Bodyw Mov Ther, 2025 (link no comentário). Bia e Caio são personagens ilustrativos.\n#jejum #treino #hipertrofia #musculacao #ciencia",
   "comment": "Estudo: J Bodyw Mov Ther (2025) https://pubmed.ncbi.nlm.nih.gov/41316673/",
-  "status": "aguardando_aprovacao",
+  "status": "pendente",
   "cover": "covers/jejum_novo.jpg",
   "formato": "novo"
  }
