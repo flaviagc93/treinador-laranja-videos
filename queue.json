@@ -107,7 +107,7 @@
   "file": "videos/jejum.mp4",
   "caption": "Treinar em jejum atrapalha o ganho de músculo? 🟠\n\nUma meta-análise com apenas 4 estudos, 3 deles com alto risco de viés, não viu diferença significativa entre treinar em jejum e treinar alimentado em massa magra, hipertrofia e força. A redução de gordura foi maior no grupo em jejum. A base de evidências é pequena e de qualidade limitada. Minha leitura: se você rende bem em jejum, tudo bem; se a carga cai, coma antes.\n\nVocê treina em jejum? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFonte: J Bodyw Mov Ther, 2025 (links no comentário fixado).\n#jejum #treino #hipertrofia #musculacao #ciencia",
   "comment": "Estudo: J Bodyw Mov Ther (2025) https://pubmed.ncbi.nlm.nih.gov/41316673/",
-  "status": "pendente",
+  "status": "substituido",
   "cover": "covers/jejum.jpg"
  },
  {
@@ -123,5 +123,13 @@
   "comment": "Estudos: Sports Med Open (2023) https://pubmed.ncbi.nlm.nih.gov/37208462/ · Grgic et al. (2019), Chronobiol Int https://vuir.vu.edu.au/40086/",
   "status": "pendente",
   "cover": "covers/horario.jpg"
+ },
+ {
+  "file": "videos/jejum_novo.mp4",
+  "caption": "A Bia treina em jejum às seis da manhã. O Caio garante que ela vai perder músculo. Será? 🟠\n\nUma meta-análise com apenas 4 estudos, 3 deles com alto risco de viés, não viu diferença significativa entre treinar em jejum e treinar alimentado em massa magra, hipertrofia e força. A redução de gordura foi maior no grupo em jejum. A base de evidências é pequena e de qualidade limitada. Minha leitura (interpretação minha): se você rende bem em jejum, tudo bem; se a carga cai, coma antes.\n\nVocê treina em jejum? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFonte: J Bodyw Mov Ther, 2025 (link no comentário). Bia e Caio são personagens ilustrativos.\n#jejum #treino #hipertrofia #musculacao #ciencia",
+  "comment": "Estudo: J Bodyw Mov Ther (2025) https://pubmed.ncbi.nlm.nih.gov/41316673/",
+  "status": "aguardando_aprovacao",
+  "cover": "covers/jejum_novo.jpg",
+  "formato": "novo"
  }
 ]
