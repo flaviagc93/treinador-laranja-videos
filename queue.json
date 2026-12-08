@@ -111,11 +111,12 @@
   "cover": "covers/jejum.jpg"
  },
  {
-  "file": "videos/cafeina.mp4",
-  "caption": "Cafeína melhora o treino de força? 🟠\n\nUma revisão de 21 meta-análises viu que a cafeína melhorou força muscular, resistência muscular e potência, além de salto e velocidade. Uma revisão de 2021 apontou evidência convincente em força máxima, resistência muscular, velocidade e potência, e alguma evidência de ganhos maiores em força e potência ao longo do treino. As doses estudadas ficam entre 3 e 9 mg por quilo de peso. Minha leitura: a cafeína é um recurso, não uma obrigação; teste a sua dose com cuidado.\n\nVocê toma cafeína antes de treinar? Comenta aqui e segue o @treinadorlaranja. 🟠\n\nFontes: Grgic et al., 2020, Br J Sports Med; Grgic, 2021, Sports Med; Grgic et al., 2019, Sports Med (links no comentário fixado).\n#cafeina #pretreino #treino #musculacao #ciencia",
+  "file": "videos/cafeina_v2.mp4",
+  "caption": "A Marina toma café antes de treinar. O Rafa acha frescura. Quem treina melhor? 🟠\n\nUma revisão reuniu 21 meta-análises: a cafeína melhorou força muscular, resistência muscular, potência, salto e velocidade. Uma revisão de 2021 classificou a evidência como convincente para força máxima, resistência, velocidade e potência. As doses estudadas ficam entre 3 e 9 mg por quilo. Mas isso mede desempenho no treino, não crescimento do músculo. Minha leitura (interpretação minha): a cafeína é um recurso, não uma obrigação; teste a sua dose com cuidado.\n\nManda pro amigo que não larga o café e segue o @treinadorlaranja: todo dia um estudo explicado. 🟠\n\nFontes: Grgic et al., 2020, Br J Sports Med; Grgic, 2021, Sports Med; Grgic et al., 2019, Sports Med (links no comentário). Marina e Rafa são personagens ilustrativos.\n#cafeina #pretreino #treino #musculacao #ciencia",
   "comment": "Estudos: Grgic et al. (2020), Br J Sports Med https://pubmed.ncbi.nlm.nih.gov/30926628/ · Grgic (2021), Sports Med https://pubmed.ncbi.nlm.nih.gov/34291426/ · Grgic et al. (2019), Sports Med https://link.springer.com/doi/10.1007/s40279-018-0997-y",
-  "status": "em_espera",
-  "cover": "covers/cafeina.jpg"
+  "status": "pendente",
+  "cover": "covers/cafeina_novo.jpg",
+  "formato": "novo"
  },
  {
   "file": "videos/horario.mp4",
