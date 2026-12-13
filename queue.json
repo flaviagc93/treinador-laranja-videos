@@ -154,5 +154,13 @@
     "media_id": "18082742537738402",
     "data": "2026-12-11",
     "formato": "story"
+  },
+  {
+    "file": "videos/step_up_maquina.mp4",
+    "cover": "covers/step_up_maquina.jpg",
+    "status": "publicado",
+    "media_id": "17998187523079433",
+    "data": "2026-12-13",
+    "formato": "video_real"
   }
 ]
